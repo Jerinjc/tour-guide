@@ -1,0 +1,69 @@
+body{
+    margin: 10px;
+    text-align: center;
+    color:aliceblue;
+}
+
+.city{
+    height: 400px;
+    width: 100%;
+    padding: 100px;
+    border-radius: 30px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    box-sizing: border-box;
+    background-image: url("https://vj-prod-website-cms.s3.ap-southeast-1.amazonaws.com/depositphotos669042260xl-1734400332096.jpg");
+}
+
+.visit-hyderabad span{
+    background-color: rgba(255, 255, 255, 0.9);
+    color: grey;
+    padding: 10px;
+    border-radius: 10px;
+
+}
+
+.about-hyderabad span{ /* display: inline-block converts an inline element into an inline-block element, which behaves like an inline element in layout but like a block element in terms of sizing and spacing.*/
+    display: inline-block;
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #2E7D32;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.things-to-do{
+    display: flex;
+    justify-content: space-evenly;
+    background: linear-gradient(#FFE5B4,#00A3C4);
+    padding: 30px 0px 10px 0px;
+    border-radius: 30px;
+
+}
+#image{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+}
+.text{
+    color: black;
+}
+
+.guide{
+    margin: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    color: black;
+    background: linear-gradient(#FEB081, #FFD8B1);
+    border-radius: 30px;
+    display: flex;
+    gap: 30px;
+    padding: 30px;
+    width: 450px;
+}
+
+.jerin{
+    height: 150px;
+    width: 150px;
+}
